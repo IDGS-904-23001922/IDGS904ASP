@@ -35,5 +35,10 @@ namespace IDGS904ASP.Controllers
             ViewBag.Propiedad = Persona;
             return View();
         }
+
+        public ActionResult Listas()
+        {
+            return View();
+        }
     }
 }

@@ -3,28 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\oscar\\documents\\desarrollo web\\idgs904asp\\idgs904asp\\controllers\\pruebascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\controllers\\pruebascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\oscar\\documents\\desarrollo web\\idgs904asp\\idgs904asp\\views\\cinepolis\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\cinepolis\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\oscar\\documents\\desarrollo web\\idgs904asp\\idgs904asp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\models\\cinepolis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\models\\cinepolis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\oscar\\documents\\desarrollo web\\idgs904asp\\idgs904asp\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\controllers\\cinepoliscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\controllers\\cinepoliscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\oscar\\documents\\desarrollo web\\idgs904asp\\idgs904asp\\views\\pruebas\\empleado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\views\\pruebas\\displaytemplates\\boolean.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\displaytemplates\\boolean.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\views\\pruebas\\empleado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\empleado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\oscar\\documents\\desarrollo web\\idgs904asp\\idgs904asp\\views\\pruebas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\views\\pruebas\\displaytemplates\\persona.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\displaytemplates\\persona.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|c:\\users\\oscar\\documents\\desarrollo web\\idgs904asp\\idgs904asp\\views\\pruebas\\contacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\views\\pruebas\\displaytemplates\\datetime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\displaytemplates\\datetime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\views\\pruebas\\editortemplates\\contacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\editortemplates\\contacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\views\\pruebas\\contacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\views\\pruebas\\contacto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\idgs904asp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A77853DA-D9A6-43A1-A068-7CC7CC14BF1E}|IDGS904ASP\\IDGS904ASP.csproj|solutionrelative:idgs904asp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,7 +62,43 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
+              "Title": "CinepolisController.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Controllers\\CinepolisController.cs",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Controllers\\CinepolisController.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Controllers\\CinepolisController.cs",
+              "RelativeToolTip": "IDGS904ASP\\Controllers\\CinepolisController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T02:04:36.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DateTime.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\DateTime.cshtml",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\DateTime.cshtml",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\DateTime.cshtml",
+              "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\DateTime.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T00:13:05.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Persona.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\Persona.cshtml",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\Persona.cshtml",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\Persona.cshtml",
+              "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\Persona.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T23:58:45.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Empleado.cshtml",
               "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Empleado.cshtml",
               "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\Empleado.cshtml",
@@ -50,12 +106,11 @@
               "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\Empleado.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-14T02:02:33.433Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-14T02:02:33.433Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "Contacto.cshtml",
               "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Contacto.cshtml",
               "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\Contacto.cshtml",
@@ -63,38 +118,60 @@
               "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\Contacto.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-14T01:40:45.994Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-14T01:40:45.994Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Index.cshtml",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\Index.cshtml",
-              "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "Contacto.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\EditorTemplates\\Contacto.cshtml",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\EditorTemplates\\Contacto.cshtml",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\EditorTemplates\\Contacto.cshtml",
+              "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\EditorTemplates\\Contacto.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-14T01:32:48.811Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-22T00:06:11.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cinepolis.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Models\\Cinepolis.cs",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Models\\Cinepolis.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Models\\Cinepolis.cs",
+              "RelativeToolTip": "IDGS904ASP\\Models\\Cinepolis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T02:10:36.31Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "PruebasController.cs",
-              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Controllers\\PruebasController.cs",
-              "RelativeDocumentMoniker": "IDGS904ASP\\Controllers\\PruebasController.cs",
-              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Controllers\\PruebasController.cs",
-              "RelativeToolTip": "IDGS904ASP\\Controllers\\PruebasController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBYAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T01:31:38.217Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Cinepolis\\Index.cshtml",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Cinepolis\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Cinepolis\\Index.cshtml",
+              "RelativeToolTip": "IDGS904ASP\\Views\\Cinepolis\\Index.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T03:00:16.154Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
+              "Title": "Boolean.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\Boolean.cshtml",
+              "RelativeDocumentMoniker": "IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\Boolean.cshtml",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\Boolean.cshtml",
+              "RelativeToolTip": "IDGS904ASP\\Views\\Pruebas\\DisplayTemplates\\Boolean.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T23:46:15.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Persona.cs",
               "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Models\\Persona.cs",
               "RelativeDocumentMoniker": "IDGS904ASP\\Models\\Persona.cs",
@@ -102,12 +179,11 @@
               "RelativeToolTip": "IDGS904ASP\\Models\\Persona.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T01:02:00.753Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-14T01:02:00.753Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IDGS904ASP\\IDGS904ASP\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "IDGS904ASP\\Controllers\\HomeController.cs",
@@ -115,8 +191,7 @@
               "RelativeToolTip": "IDGS904ASP\\Controllers\\HomeController.cs",
               "ViewState": "AgIAABMAAAAAAAAAAADwvzYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T01:00:48.604Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-14T01:00:48.604Z"
             }
           ]
         }

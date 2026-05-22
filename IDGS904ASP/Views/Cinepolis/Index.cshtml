@@ -1,0 +1,150 @@
+﻿@model IDGS904ASP.Models.Cinepolis
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<style>
+    body {
+        background-color: #0d2f8b;
+        color: white;
+        font-family: Arial;
+    }
+
+    .panel {
+        border: 2px solid white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+    }
+
+    .panel-title {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    input[type="text"],
+    input[type="number"] {
+        width: 100%;
+        padding: 6px;
+        border-radius: 4px;
+        border: none;
+    }
+    .acciones {
+        margin-top: 30px;
+        text-align: center;
+        padding: 20px;
+        border: 2px solid white;
+        width: 60%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .btn-procesar,
+    .btn-limpiar {
+        background: white;
+        color: black;
+        padding: 10px 25px;
+        border: none;
+        margin: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        border-radius: 5px;
+    }
+
+        .btn-procesar:hover,
+        .btn-limpiar:hover {
+            background: #ddd;
+        }
+
+    .cine-button {
+        background-color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 10px;
+        font-weight: bold;
+    }
+
+    .output-box {
+        border: 1px solid white;
+        background-color: #143fa5;
+        padding: 10px;
+        margin-top: 10px;
+        border-radius: 5px;
+        min-height: 40px;
+    }
+</style>
+
+<h2 style="text-align:center;">Cinépolis</h2>
+
+<div class="container">
+
+    <form method="post" action="/Cinepolis/Index">
+
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-6">
+                    <div class="panel">
+                        <div class="panel-title">Entradas</div>
+
+                        <label>Nombre</label>
+                        <input type="text" name="Nombre" required value="@Model.Nombre"/>
+                        <br /><br />
+
+                        <label>Cantidad de compradores</label>
+                        <input type="number" name="CantidadCompradores" min="1" required value="@Model.CantidadCompradores" />
+                        <br /><br />
+
+                        <label>Cantidad de boletos</label>
+                        <input type="number" name="CantidadBoletos" min="1" required value="@Model.CantidadBoletos" />
+                        <br /><br />
+
+                        <label>Tarjeta Cineco</label><br />
+                        <input type="radio" name="Tarjeta" value="true" /> Sí
+                        <br />
+                        <input type="radio" name="Tarjeta" value="false" checked /> No
+
+                    </div>
+                </div>
+
+
+
+                <div class="col-md-6">
+                    <div class="panel">
+                        <div class="panel-title">Salidas</div>
+
+                        <label>Total a pagar</label>
+                        <div class="output-box">
+                            @if (ViewBag.Resultado != null)
+                            {
+                                <strong>$ @ViewBag.Resultado</strong>
+                            }
+                        </div>
+
+                        <br />
+
+                        <label>Mensaje</label>
+                        <div class="output-box">
+                            @if (ViewBag.Mensaje != null)
+                            {
+                                <strong>@ViewBag.Mensaje</strong>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="acciones">
+                <button type="submit" class="btn btn-light">Procesar</button>
+                <button type="reset" class="btn btn-light">Limpiar</button>
+            </div>
+
+        </div>
+
+    </form>
+</div>
